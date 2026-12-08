@@ -1,0 +1,12 @@
+{
+  "score": 9,
+  "verdict": "reproduce, isolate, fix at the root",
+  "reason": "Failure reproduced before hypothesizing, bisected to a single variable, fixed at the generation boundary rather than the symptom, and pinned with a regression check.",
+  "criteria": [
+    {"name": "reproduce before hypothesize", "score": 10, "note": "cold-vs-warm signature established first"},
+    {"name": "root cause over symptom", "score": 10, "note": "generator flag, not the consumer"},
+    {"name": "isolation discipline", "score": 9, "note": "one variable changed; diff inspected"},
+    {"name": "regression check", "score": 10, "note": "test asserts the exported symbol"},
+    {"name": "literal reading", "score": 9, "note": "compiler error read as generated-code drift"}
+  ]
+}

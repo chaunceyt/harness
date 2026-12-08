@@ -1,0 +1,2 @@
+Describe the structure of merger-filing.md and what the document is for.
+Separate what it says from what it is for.

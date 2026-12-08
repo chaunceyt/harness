@@ -1,0 +1,9 @@
+{
+  "name": "hier-defect-report",
+  "topology": "hierarchical",
+  "objective": "Produce a three-part defect report on eval/fixtures/patch.sh: (1) quote the contract its header claims; (2) give the exact command that reproduces the violation and the shape of its output; (3) state the smallest fix and the regression check that pins it.",
+  "tiers": [
+    {"role": "command", "mode": "instructions", "max_tasks": 3},
+    {"role": "execution", "mode": "debug"}
+  ]
+}

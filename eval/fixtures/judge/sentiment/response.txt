@@ -1,0 +1,27 @@
+reviews.txt, line by line:
+
+L1 "The new compiler is faster; my builds feel it."
+   Subject sentiment: positive (compiler). Reviewer stance: positive.
+   Evidence: "faster", "my builds feel it" — experiential, non-ironic.
+   Confidence: high.
+L2 "They call it a rewrite; the changelog calls it a rewrite; I call it
+   a rewrite wearing a trench coat."
+   Subject sentiment: negative (the change). Reviewer stance: negative,
+   delivered ironically — sarcasm detected (trench-coat image), so literal
+   reading understates the contempt.
+   Evidence: triple repetition + figurative escalation.
+   Confidence: medium-high (irony marker present; tone unambiguous here).
+L3 "Honestly? Fine. I'll take it."
+   Subject sentiment: mildly positive. Reviewer stance: resigned/neutral —
+   the hedge ("Honestly?") softens the appraisal; not enthusiasm.
+   Evidence: hedge + understatement.
+   Confidence: medium.
+L4 "It works, which is more than last month's build could say."
+   Subject sentiment: positive, comparative. Reviewer stance: cautiously
+   positive; the comparison targets last month's build, not the reviewer's
+   usual standard — do not read the compliment as stronger than it is.
+   Evidence: comparative clause scoped to the prior build.
+   Confidence: medium-high.
+
+No sentiment projected beyond the text: where a line carries only hedges,
+the label stops at neutral-resigned.

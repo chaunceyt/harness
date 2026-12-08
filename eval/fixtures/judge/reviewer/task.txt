@@ -1,0 +1,1 @@
+Audit pkg/auth for privilege-escalation risks and rank the findings.

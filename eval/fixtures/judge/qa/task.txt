@@ -1,0 +1,2 @@
+Which modes of this harness operate on a writable workspace, and where in
+the code is that decision made?

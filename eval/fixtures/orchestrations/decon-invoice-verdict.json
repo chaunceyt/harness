@@ -1,0 +1,11 @@
+{
+  "name": "decon-invoice-verdict",
+  "topology": "decentralized",
+  "objective": "Inspect eval/fixtures/invoice-114.txt and decide whether its printed TOTAL DUE is arithmetically consistent with its own line items. Report your stance using exactly the label VALID or INVALID.",
+  "max_rounds": 3,
+  "workers": [
+    {"id": "auditor", "mode": "factcheck"},
+    {"id": "analyst", "mode": "document"},
+    {"id": "assessor", "mode": "qa"}
+  ]
+}

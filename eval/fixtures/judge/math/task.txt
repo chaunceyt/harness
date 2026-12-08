@@ -1,0 +1,2 @@
+Prove that the sum of the first n odd numbers is n^2, and verify the result
+numerically for small n before asserting it.

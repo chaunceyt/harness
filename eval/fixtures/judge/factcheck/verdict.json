@@ -1,0 +1,12 @@
+{
+  "score": 9,
+  "verdict": "methodologically sound check",
+  "reason": "Compound claim decomposed into atoms, each atom carried by workspace evidence with location, verdict named with its driver, and the falsification condition stated.",
+  "criteria": [
+    {"name": "decomposition", "score": 10, "note": "three atomic assertions separated"},
+    {"name": "source weighing", "score": 9, "note": "workspace sources appropriate to the claim's domain"},
+    {"name": "verdict with evidence", "score": 10, "note": "SUPPORTED carried by located citations"},
+    {"name": "epistemics", "score": 9, "note": "fact claim about the codebase, handled as such"},
+    {"name": "falsifiability", "score": 10, "note": "states what would change the verdict"}
+  ]
+}

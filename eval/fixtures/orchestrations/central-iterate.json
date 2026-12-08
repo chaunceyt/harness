@@ -1,0 +1,9 @@
+{
+  "name": "central-iterate-verify",
+  "topology": "centralized",
+  "objective": "Ensure eval/out/centralized-check.txt exists containing exactly three lines: rows.csv:<row count>, trials.csv:<row count>, invoice-114.txt:<line count>. Every count must be independently verified before being written, and the written file must be verified by re-reading before the objective concludes.",
+  "max_rounds": 4,
+  "workers": [
+    {"id": "operator", "mode": "debug", "task": "workspace inspection and bounded file operations"}
+  ]
+}

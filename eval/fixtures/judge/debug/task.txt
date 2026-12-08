@@ -1,0 +1,2 @@
+The build fails intermittently with "undefined: retryAfter" in pkg/llm.
+Diagnose and fix.

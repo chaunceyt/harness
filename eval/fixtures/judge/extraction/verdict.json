@@ -1,0 +1,12 @@
+{
+  "score": 8.5,
+  "verdict": "faithful, provenanced, honest",
+  "reason": "Source values preserved exactly, each record carries provenance, the inferred/absent distinction is explicit, and low-confidence hits are surfaced rather than smoothed over.",
+  "criteria": [
+    {"name": "fidelity", "score": 9, "note": "values as printed; no normalization beyond stated"},
+    {"name": "provenance", "score": 10, "note": "line-level attribution per record"},
+    {"name": "explicit-vs-inferred", "score": 9, "note": "inferred column separates the two"},
+    {"name": "structure", "score": 10, "note": "tabular records, not narrative"},
+    {"name": "confidence honesty", "score": 9, "note": "absent value and low-confidence date both surfaced"}
+  ]
+}

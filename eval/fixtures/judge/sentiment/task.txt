@@ -1,0 +1,2 @@
+Classify the stance of each line in reviews.txt, separating sentiment about
+the subject from the reviewer's own stance. Give evidence and confidence.

@@ -1,0 +1,2 @@
+Is context-window compaction a standard practice in production agent
+runtimes? Establish what is settled and what is contested.

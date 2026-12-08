@@ -1,0 +1,11 @@
+{
+  "name": "market-energy-allocation",
+  "kind": "market",
+  "objective": "Compete for scarce compute demand across two segments over four rounds.",
+  "rounds": 4,
+  "budget": 20,
+  "segments": [
+    {"name": "energy", "demand": 24, "value": 1.5},
+    {"name": "data", "demand": 12, "value": 3.0}
+  ]
+}

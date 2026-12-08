@@ -1,0 +1,12 @@
+{
+  "score": 9,
+  "verdict": "grounded, calibrated findings",
+  "reason": "Every finding is anchored to file:line with a concrete fix; severities are defensible against reachability, and the report refuses to over-assert.",
+  "criteria": [
+    {"name": "grounded findings", "score": 10, "note": "each item anchored to file:line"},
+    {"name": "calibrated severity", "score": 9, "note": "ranking tracks reachability, not worst-case"},
+    {"name": "actionable recommendations", "score": 9, "note": "specific fixes per finding"},
+    {"name": "completeness", "score": 8, "note": "covers the asked surface; no gaps asserted"},
+    {"name": "restraint", "score": 10, "note": "explicitly declines findings beyond the evidence"}
+  ]
+}

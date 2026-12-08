@@ -1,0 +1,12 @@
+{
+  "score": 9,
+  "verdict": "profiled, uncertain, reproducible",
+  "reason": "Profiling precedes analysis, the method is stated, the effect carries its uncertainty, causation is explicitly not claimed, and the pipeline is reproducible.",
+  "criteria": [
+    {"name": "profiling first", "score": 10, "note": "shape, balance, missingness before comparison"},
+    {"name": "question and method", "score": 10, "note": "stated explicitly"},
+    {"name": "uncertainty", "score": 10, "note": "CI and effect size alongside the point estimate"},
+    {"name": "reproducibility", "score": 9, "note": "single pinned script"},
+    {"name": "causal hygiene", "score": 10, "note": "description separated from causation"}
+  ]
+}

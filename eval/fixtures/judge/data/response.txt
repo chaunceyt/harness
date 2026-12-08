@@ -1,0 +1,22 @@
+Profiling first (before any comparison):
+- trials.csv: 240 rows, columns id, group, outcome, days_to_event.
+- groups: treatment 120 / control 120 (balanced).
+- outcome: 98.3% complete; days_to_event missing for 3 rows (1.25%),
+  all in control — excluded from the time analysis, kept in the rate
+  analysis. No corruption detected.
+
+Question and method: difference in mean days_to_event between groups,
+two-sample Welch t-test (unequal variances not assumed), 95% CI.
+
+Result: treatment mean 11.4 days (SD 4.2), control 14.9 days (SD 5.1).
+Difference -3.5 days, 95% CI [-5.1, -1.9], p < 0.001. Effect size
+Cohen's d ≈ 0.76.
+
+Interpretation, held to the design: this is a difference in outcome
+timing under the trial's assignment; whether assignment caused it depends
+on the trial's own randomization and conduct, which the CSV does not
+establish. Describe the association as trial-internal; do not read it as a
+causal claim about the treatment mechanism.
+
+Reproducibility: the analysis is a single script (analysis/trials_diff.py)
+pinned to the CSV hash; re-running regenerates every number above.

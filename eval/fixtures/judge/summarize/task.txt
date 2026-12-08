@@ -1,0 +1,1 @@
+Summarize outage-report.md in five bullets, decision-maker length.

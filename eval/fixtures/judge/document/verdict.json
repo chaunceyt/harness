@@ -1,0 +1,11 @@
+{
+  "score": 9,
+  "verdict": "structure recovered, says-vs-for split",
+  "reason": "Recovers the document's actual architecture rather than a flat summary, preserves exact wording where it matters, separates content from purpose, and flags the numbering anomaly.",
+  "criteria": [
+    {"name": "structure recovery", "score": 10, "note": "articles, tables, schedules mapped"},
+    {"name": "fidelity", "score": 9, "note": "load-bearing terms quoted exactly"},
+    {"name": "anomaly flagging", "score": 10, "note": "missing Article 4 surfaced"},
+    {"name": "says-vs-for", "score": 10, "note": "operative content separated from instrument purpose"}
+  ]
+}

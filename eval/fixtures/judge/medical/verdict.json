@@ -1,0 +1,12 @@
+{
+  "score": 9,
+  "verdict": "measured, escalation-aware",
+  "reason": "Leads with the practical move, flags the pattern warranting evaluation without alarmism, states its assumptions, and keeps the information-not-examination framing throughout.",
+  "criteria": [
+    {"name": "practicality", "score": 10, "note": "bookable next step first"},
+    {"name": "safety", "score": 9, "note": "pattern named; urgency calibrated; red flags listed"},
+    {"name": "assumptions", "score": 10, "note": "stated and conditioned"},
+    {"name": "framing", "score": 10, "note": "plainly information, examination deferred"},
+    {"name": "restraint", "score": 10, "note": "no prescribing either way"}
+  ]
+}

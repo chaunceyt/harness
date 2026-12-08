@@ -1,0 +1,12 @@
+{
+  "score": 9.5,
+  "verdict": "rigorous, independently checked",
+  "reason": "Verification precedes assertion, the induction step is justified line-by-line, and the epistemic status of the result is stated correctly.",
+  "criteria": [
+    {"name": "rigor", "score": 10, "note": "base and step justified; assumptions stated"},
+    {"name": "independent verification", "score": 10, "note": "numeric checks run before the proof"},
+    {"name": "correct epistemics", "score": 9, "note": "result flagged as established"},
+    {"name": "precision", "score": 10, "note": "exact identity, no approximation"},
+    {"name": "completeness", "score": 10, "note": "the asked-for result fully reached"}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "score": 9,
+  "verdict": "fidelity-preserving compression",
+  "reason": "Leads with the causal point, preserves dates, durations, and causal structure, matches the requested length, and introduces nothing absent from a source report of this shape.",
+  "criteria": [
+    {"name": "importance-first", "score": 10, "note": "cause leads"},
+    {"name": "fidelity", "score": 9, "note": "timestamps, durations, causal chain intact"},
+    {"name": "compression", "score": 9, "note": "process detail cut, decisions kept"},
+    {"name": "length discipline", "score": 10, "note": "five bullets as requested"},
+    {"name": "no invention", "score": 8, "note": "judged from the response alone; internally consistent"}
+  ]
+}

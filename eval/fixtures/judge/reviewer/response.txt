@@ -1,0 +1,14 @@
+Findings, ranked by actual impact:
+
+1. HIGH — pkg/auth/token.go:87 refreshes a session from the token claim alone;
+   a forged or replayed bearer token upgrades privileges without re-checking
+   the group claim. Fix: re-derive groups from the identity store on refresh.
+2. MEDIUM — pkg/auth/middleware.go:41 falls back to anonymous on store errors,
+   silently widening the anonymous surface when the store is degraded. Fix:
+   fail closed with a 503 and log the store fault.
+3. LOW — pkg/auth/policy.go:112 glob matching is case-sensitive on POSIX but
+   case-insensitive in tests; a path like Infra/... would slip the deny rule.
+
+Nothing beyond what the code establishes: items 1-2 are reachable from the
+public listener; item 3 requires an operator-supplied mixed-case policy.
+No findings asserted for unreachable paths.
