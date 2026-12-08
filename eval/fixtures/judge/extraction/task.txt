@@ -1,0 +1,2 @@
+Extract vendors, contract values, and renewal dates from
+vendor-agreement.txt. Mark inferred fields separately and attach provenance.

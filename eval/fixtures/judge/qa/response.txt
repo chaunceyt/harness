@@ -1,0 +1,13 @@
+Direct answer: the six full-posture modes — coder, automator, math, debug,
+data, instructions — operate on a writable workspace.
+
+Where it is enforced:
+- The posture classification is internal/agent/agent.go:167-175: those six
+  modes map to postureFull; every other mode falls to postureReadOnly.
+- Writability is internal/agent/agent.go:177-180: Writable() reports
+  posture == postureFull, and the CLI threads it into the environment at
+  cmd/harness/main.go (AllowWrite: mode.Writable()).
+
+Established from the workspace: the mode→posture mapping and the
+AllowWrite threading, both quoted above. Inferred: nothing — the question
+is answered entirely by the cited code.

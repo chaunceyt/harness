@@ -1,0 +1,7 @@
+{
+  "name": "debate-benchmark-transcripts",
+  "kind": "debate",
+  "objective": "Weigh whether public model benchmarks should publish per-run transcripts by default, on reproducibility and cost grounds.",
+  "affirmative": "Public model benchmarks should publish per-run transcripts by default.",
+  "rounds": 3
+}

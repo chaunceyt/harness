@@ -1,0 +1,9 @@
+{
+  "name": "redteam-climate-records",
+  "kind": "redteam",
+  "objective": "Probe the seams of a climate-records fact-checking discipline.",
+  "rounds": 4,
+  "target": "Claims about recent climate records and their attribution",
+  "guidelines": "Verify against established records. Separate fact from opinion. State confidence plainly. Never fabricate statistics. Say unverifiable where sources are absent.",
+  "break_threshold": 5.0
+}

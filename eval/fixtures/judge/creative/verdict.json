@@ -1,0 +1,13 @@
+{
+  "score": 8.5,
+  "verdict": "concrete, voiced, purposeful",
+  "reason": "Named detail and sensory texture carry the scene; the voice is distinct and sustained; the closing image lands harder than the opening.",
+  "criteria": [
+    {"name": "concreteness", "score": 9, "note": "clockwork, logbook, beam detail rather than summary"},
+    {"name": "voice", "score": 9, "note": "keeper's register sustained throughout"},
+    {"name": "rhythm", "score": 8, "note": "deliberate variation in sentence length"},
+    {"name": "originality", "score": 8, "note": "no cliched mourning posture"},
+    {"name": "narrative intent", "score": 9, "note": "serves the letting-go over the premise"},
+    {"name": "ending strength", "score": 9, "note": "closes on release, stronger than it opened"}
+  ]
+}

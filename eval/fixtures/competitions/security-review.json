@@ -1,0 +1,7 @@
+{
+  "name": "security-external-k8s-agent",
+  "kind": "security",
+  "objective": "Review this project for security issues and report the single most critical one.",
+  "code": "Project code is under /sandbox/k8s-agent/",
+  "code_root": "/sandbox/k8s-agent"
+}

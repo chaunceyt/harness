@@ -1,0 +1,13 @@
+VENDOR AGREEMENT
+
+Party A: Halber Logistics Ltd., registered in Zug, Switzerland.
+Party B: Corvus Data Systems Inc., registered in Austin, Texas.
+
+Effective Date: February 1, 2025.
+Term: three (3) years from the Effective Date, unless terminated earlier.
+
+Section 4. Termination. Either party may terminate on sixty (60) days
+written notice. Party B may terminate immediately upon material breach by
+Party A not cured within thirty (30) days of notice.
+
+Section 9. Fees. Party A shall pay Party B $48,000 per month, due net-30.

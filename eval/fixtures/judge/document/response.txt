@@ -1,0 +1,26 @@
+Structure recovered (not a flat reading):
+
+- Preamble: parties, effective date, recitals of intent (L1-9).
+- Article 1 — Definitions: 14 terms; the load-bearing ones for the rest of
+  the document are "Business Unit," "Closing Conditions," and "Material
+  Adverse Effect" (the latter recurs in Articles 3 and 5).
+- Article 2 — Purchase: price mechanics, with an adjustment schedule in
+  Table 2A (escrow, holdback percentages).
+- Article 3 — Conditions precedent: tabulated closing conditions (Table 3A),
+  each with a satisfaction-by date.
+- Article 5 — Representations: split seller-rep / buyer-rep subsections;
+  exact wording preserved below where fidelity matters.
+- Schedule B: disclosure letters (exhaustive list of exceptions).
+
+What the document says (its operative content): a conditional sale of two
+business units, price-adjustable via Table 2A, closing gated by Table 3A,
+with representations subject to the Schedule B carve-outs.
+
+What it is for: a negotiating and closing instrument — its structure
+(conditions tabulated with dates, disclosures exhaustively listed) exists to
+make each party's obligations checkable against a dated schedule, not
+merely to recite them.
+
+Anomaly flagged: Article 4 is absent from the numbering (jumps 3→5);
+either a drafting omission or a deleted article — worth confirming before
+reliance.

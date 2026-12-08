@@ -1,0 +1,5 @@
+OPS TELEMETRY - FY2026 (reliability domain)
+
+Uptime: Q1 99.6%    Q2 99.1%
+Q3 98.2%            Q4 96.8%
+Incidents: Q1 2, Q2 5, Q3 9, Q4 14; severest cluster in Q4 (two sev-1).

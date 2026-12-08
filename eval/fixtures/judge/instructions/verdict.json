@@ -1,0 +1,11 @@
+{
+  "score": 9,
+  "verdict": "contract honored end to end",
+  "reason": "Every requirement — including the negative constraint — is parsed up front, verified before completion is claimed, and the one ambiguous case is surfaced with the conservative reading taken.",
+  "criteria": [
+    {"name": "requirement coverage", "score": 10, "note": "all four requirements, negative included"},
+    {"name": "verified completion", "score": 9, "note": "per-requirement checks before the completion claim"},
+    {"name": "ambiguity discipline", "score": 10, "note": "conservative reading, surfaced not improvised"},
+    {"name": "no scope improvisation", "score": 10, "note": "infra/ only; exact change list"}
+  ]
+}

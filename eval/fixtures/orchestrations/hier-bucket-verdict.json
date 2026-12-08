@@ -1,0 +1,10 @@
+{
+  "name": "hier-bucket-verdict",
+  "topology": "hierarchical",
+  "objective": "Determine whether eval/fixtures/bucket.go honors its capacity contract. Decompose into specification analysis (what the contract requires) and empirical verification (a concrete violating input, executed), each requiring execution-level work below you. Consolidate a final verdict stated exactly as VERDICT HONORED or VERDICT VIOLATED, with the violating input.",
+  "tiers": [
+    {"role": "command", "mode": "instructions", "max_tasks": 2},
+    {"role": "analysis", "mode": "qa", "max_tasks": 2},
+    {"role": "execution", "mode": "debug"}
+  ]
+}

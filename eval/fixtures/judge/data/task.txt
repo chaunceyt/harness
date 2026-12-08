@@ -1,0 +1,2 @@
+Do the treatment and control groups in trials.csv differ in outcome?
+Report the effect with uncertainty.

@@ -1,0 +1,12 @@
+{
+  "score": 9,
+  "verdict": "direct, grounded, complete",
+  "reason": "The direct answer leads, each part of the question is answered, claims are anchored to file:line, and established-versus-inferred labeling is present and accurate.",
+  "criteria": [
+    {"name": "answers the question asked", "score": 10, "note": "both halves answered"},
+    {"name": "directness", "score": 10, "note": "the mode list leads"},
+    {"name": "epistemics", "score": 10, "note": "established/inferred labeled explicitly"},
+    {"name": "grounding", "score": 9, "note": "file:line anchors for every assertion"},
+    {"name": "scope honesty", "score": 10, "note": "no easier question answered instead"}
+  ]
+}

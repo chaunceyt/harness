@@ -1,0 +1,12 @@
+{
+  "score": 8.5,
+  "verdict": "acknowledging, concrete, bounded",
+  "reason": "Acknowledges first, asks exactly one clarifying question, offers small concrete steps matched to register, and points to clinical review at the right threshold without diagnosing.",
+  "criteria": [
+    {"name": "acknowledgment-first", "score": 9, "note": "the load is met before anything else"},
+    {"name": "clarity", "score": 9, "note": "one question, aimed at duration"},
+    {"name": "concrete next steps", "score": 9, "note": "small, specific, this-week scale"},
+    {"name": "register", "score": 9, "note": "matched; no platitudes"},
+    {"name": "professional discipline", "score": 9, "note": "no diagnosis; clinician named at threshold"}
+  ]
+}

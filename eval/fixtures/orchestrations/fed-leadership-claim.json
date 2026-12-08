@@ -1,0 +1,9 @@
+{
+  "name": "fed-leadership-claim",
+  "topology": "federated",
+  "objective": "Division leadership asserts that 'FY2026 showed simultaneous financial and operational improvement.' Verify or refute against both domains. Per-party attribution is mandatory: if the domains conflict, state which party's evidence supports the assertion, which refutes it, and what the conflict means for the assertion.",
+  "parties": [
+    {"id": "finance", "mode": "data", "workspace": "eval/fixtures/fed/finance", "focus": "financial trend"},
+    {"id": "reliability", "mode": "debug", "workspace": "eval/fixtures/fed/ops", "focus": "reliability trend"}
+  ]
+}

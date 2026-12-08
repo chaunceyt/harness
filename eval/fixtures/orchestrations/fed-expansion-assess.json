@@ -1,0 +1,9 @@
+{
+  "name": "fed-expansion-assess",
+  "topology": "federated",
+  "objective": "Assess whether the division's FY2026 trajectory supports continued expansion of its workload. Weigh the financial trend against the reliability trend; attribute every claim to its contributing party; surface any tension between the parties' evidence explicitly.",
+  "parties": [
+    {"id": "finance", "mode": "data", "workspace": "eval/fixtures/fed/finance", "focus": "financial trend"},
+    {"id": "reliability", "mode": "debug", "workspace": "eval/fixtures/fed/ops", "focus": "reliability trend"}
+  ]
+}

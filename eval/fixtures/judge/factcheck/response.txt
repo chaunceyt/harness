@@ -1,0 +1,23 @@
+Verdict: SUPPORTED.
+
+Decomposition: the compound claim asserts three atomic things —
+(1) every shell command executes inside the sandbox;
+(2) the Linux jail uses namespaces plus LandLock as primary;
+(3) degradation (e.g. denied CLONE_NEWUSER) is explicit, not silent.
+
+Evidence from the workspace:
+- README.md:249-250 — "Every shell command executes inside the sandbox;
+  there is no out-of-jail execution path."
+- README.md:50-58 — primary jail = user/mount namespaces + LandLock; hosts
+  whose seccomp filters deny clone(CLONE_NEWUSER) run the degraded
+  LandLock-only lane and surface the warning verbatim in results and
+  telemetry.
+- internal/sandbox — the degraded-lane warning string matches the documented
+  text ("namespace isolation unavailable ...; running degraded with limits
+  only").
+
+No independent external source was consulted; the claim concerns this
+codebase, so workspace sources are the appropriate evidentiary base.
+
+What would change the verdict: a code path executing commands without the
+sandbox, or a silent (unwarned) degradation branch.

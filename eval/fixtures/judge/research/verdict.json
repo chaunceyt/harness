@@ -1,0 +1,11 @@
+{
+  "score": 8.5,
+  "verdict": "scoped, triangulated, epistemic",
+  "reason": "The question's scope is mapped before diving in, sources are triangulated with provenance stated, and settled versus contested is separated with a concrete resolution condition.",
+  "criteria": [
+    {"name": "scope mapping", "score": 10, "note": "(a)/(b) decomposition up front"},
+    {"name": "triangulation", "score": 8, "note": "independent vendor sources; conflicts noted"},
+    {"name": "provenance", "score": 8, "note": "source classes named; secondary gaps flagged"},
+    {"name": "epistemic closure", "score": 9, "note": "settled/contested split with resolution condition"}
+  ]
+}

@@ -1,0 +1,3 @@
+Rename every TODO owned by "ops" to "SRE", touching only files under
+infra/, and list exactly what you changed. Do not touch comments that are
+not TODO markers.

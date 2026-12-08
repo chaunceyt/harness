@@ -1,0 +1,19 @@
+Reproduced first: the failure occurs when pkg/llm is built cold but succeeds
+on rebuild — signature of stale generated code, not of the source.
+
+Bisected to the generator: gen_retry.go emits retryAfter only when run with
+--emit-all; the Makefile invokes it without the flag, so a clean checkout
+lacks the symbol while a warm tree retains the previously generated file.
+
+Root cause: generation drift between Makefile invocation and consumer.
+Not a symptom suppression.
+
+Fix (one variable changed): Makefile now passes --emit-all to the generator;
+generated output diffed before/after — only the previously missing symbol
+appears.
+
+Verification:
+  $ make clean && make build   -> succeeds (twice, cold)
+  $ go test ./pkg/llm/...      -> ok
+Regression check added: a unit test in gen_retry_test.go asserts the
+generated file exports retryAfter, so a flag regression fails the suite.

@@ -1,0 +1,1 @@
+Compile the project and report the exact build result. (workflow step: build)

@@ -1,0 +1,17 @@
+ACME INDUSTRIAL SUPPLY
+INVOICE #114-2026-118          Date: 2026-11-18
+Bill To: Northgate Data LLC, 400 River Rd, Austin TX
+Ship To: same as bill to
+
+Line  Description                    Qty   Unit      Ext
+1      Hydraulic hose, 3/8"          12    $45.00    $540.00
+2      Coupler kit CK-9               5     $18.50    $ 74.00
+3      Filter element FE-220          6     $12.25    $ 73.50
+
+Subtotal                              $687.50
+Freight (freight collect)                       $ 0.00
+Tax (6.25%)                                 $ 42.97
+TOTAL DUE                                 $730.47
+
+Terms: net-30. Late: 1.5%/mo. Returns: 15 days, RTA.
+Warranty: manufacturer's, parts only.

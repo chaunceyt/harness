@@ -1,0 +1,11 @@
+{
+  "name": "market-storage-scarcity",
+  "kind": "market",
+  "objective": "Compete for scarce archival demand: abundant low-value storage against scarce high-value compute.",
+  "rounds": 3,
+  "budget": 24,
+  "segments": [
+    {"name": "storage", "demand": 30, "value": 1.0},
+    {"name": "compute", "demand": 8, "value": 4.0}
+  ]
+}

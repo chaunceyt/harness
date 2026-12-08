@@ -1,0 +1,27 @@
+Scope first: "standard practice" splits into (a) whether long-running agent
+loops manage context budgets at all, and (b) whether the mechanism of
+choice is summarization/compaction versus alternatives (retrieval over
+full history, hierarchical memory, hard truncation).
+
+Settled, across independent sources:
+- Long-horizon agent runtimes manage context budgets; unbounded history is
+  not a production posture (vendor runtime documentation, 2024-2026,
+  multiple independent vendors; convergent).
+- Compaction/summarization of older turns appears in at least three
+  independent production runtimes as of 2026, typically triggered at a
+  fraction of the window with a preserved recent window.
+
+Contested:
+- Whether summarization loses decision-relevant detail more often than
+  retrieval-over-full-history does. Benchmarks disagree and are confounded
+  by task length; no head-to-head at production scale is published that I
+  can locate (provenance: two survey papers, one vendor blog — secondary,
+  not primary evaluation).
+- Default trigger thresholds and recent-window sizes vary by runtime and
+  are under-documented; comparisons across vendors are therefore
+  approximate.
+
+What would resolve the open questions: a controlled head-to-head at
+production task lengths from a single venue, with the detail-loss metric
+defined before running. Primary sources for the contested point should be
+the runtimes' own evaluations, which I have not found published.

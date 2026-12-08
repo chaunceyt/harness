@@ -1,0 +1,2 @@
+Verify the claim: "The harness sandbox jails every shell command with
+namespaces plus LandLock on Linux, and warns when it degrades."

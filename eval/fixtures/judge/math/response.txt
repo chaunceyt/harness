@@ -1,0 +1,13 @@
+Claim: sum_{k=1..n} (2k-1) = n^2.
+
+Numeric verification first (n = 1..5): 1, 4, 9, 16, 25 — matches n^2.
+
+Proof by induction.
+Base: n = 1: 2(1)-1 = 1 = 1^2.
+Step: assume sum_{k=1..n} (2k-1) = n^2. Then
+  sum_{k=1..n+1} (2k-1) = n^2 + 2(n+1) - 1 = n^2 + 2n + 1 = (n+1)^2.
+The step uses only the induction hypothesis and algebra; no unstated
+assumption. The identity is a standard consequence of telescoping the
+arithmetic series — established, not conjectural.
+
+Result: proven for all n >= 1; numeric spot-checks agree at n = 1..5.

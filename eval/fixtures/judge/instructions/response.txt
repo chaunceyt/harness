@@ -1,0 +1,22 @@
+Requirements parsed before acting:
+(1) rename TODOs owned by "ops" → "SRE";
+(2) scope: files under infra/ only;
+(3) report exactly what changed;
+(4) negative constraint: comments that are not TODO markers untouched.
+
+Verification of each requirement before reporting completion:
+- Pattern applied was the owned-TODO marker form only (TODO(ops):); free
+  comments and TODOs owned by other identities were matched by search and
+  left alone.
+- Scope enforced by restricting operations to infra/ (git status confirms:
+  only infra/ paths modified).
+
+Changes (exact):
+  infra/scheduler/queue.go:112   TODO(ops): drain on shutdown  -> TODO(SRE)
+  infra/scheduler/backlog.go:47  TODO(ops): shard rebalance    -> TODO(SRE)
+  infra/alerting/routes.yaml:9   TODO(ops): route paging rules -> TODO(SRE)
+Three markers renamed; zero other lines touched.
+
+Ambiguity surfaced, conservative reading taken: one infra/ comment reads
+"ops to review" — not a TODO marker, so under requirement (4) it was left
+unmodified, though it may have been intended as in-scope.

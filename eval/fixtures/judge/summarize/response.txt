@@ -1,0 +1,11 @@
+- The 2026-11-02 outage (3h 41m) was caused by a bad cache-invalidation
+  rollout in the edge tier, not by demand: traffic was normal at onset.
+- On-call detected cache-staleness at 09:12 UTC; the rollback decision
+  landed at 10:31 UTC — the longest single interval of the incident.
+- Rollback restored freshness by 11:53 UTC; no data loss was reported from
+  any region.
+- Two contributing factors: the rollout skipped the soak window, and the
+  staleness alarm fired into a channel with no on-call acknowledgment
+  that morning.
+- Recommended: enforce soak windows mechanically and page the incident
+  channel directly for staleness alarms.

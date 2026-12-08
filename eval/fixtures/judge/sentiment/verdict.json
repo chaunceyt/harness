@@ -1,0 +1,12 @@
+{
+  "score": 8.5,
+  "verdict": "granular, evidenced, restrained",
+  "reason": "Stance separated from subject sentiment at the right granularity, irony and hedging distinguished with textual evidence, confidences assigned, and no sentiment projected past the text.",
+  "criteria": [
+    {"name": "stance granularity", "score": 9, "note": "subject vs reviewer split per line"},
+    {"name": "figure-of-speech discipline", "score": 9, "note": "sarcasm and hedging named with markers"},
+    {"name": "intensity and targets", "score": 8, "note": "comparative target scoped correctly"},
+    {"name": "evidence", "score": 9, "note": "each label carried by quoted text plus confidence"},
+    {"name": "restraint", "score": 9, "note": "hedge-only lines stopped at neutral"}
+  ]
+}

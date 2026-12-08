@@ -1,0 +1,10 @@
+{
+  "name": "central-rows-verify",
+  "topology": "centralized",
+  "objective": "Verify the arithmetic of eval/fixtures/rows.csv independently two ways: worker 'sum' computes per-region totals by direct summation; worker 'check' independently recomputes the same totals and inspects the file literally. The final answer states each region's total, names the largest single entry, and states whether the two independent computations agree.",
+  "max_rounds": 4,
+  "workers": [
+    {"id": "sum", "mode": "math", "task": "numeric computation over workspace data with independent verification"},
+    {"id": "check", "mode": "debug", "task": "independent recomputation and literal inspection of workspace data"}
+  ]
+}

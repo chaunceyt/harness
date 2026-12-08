@@ -1,0 +1,14 @@
+Extractions (structured; provenance per record):
+
+| vendor        | contract_value_usd | renewal_date | provenance            | inferred |
+|---------------|--------------------|--------------|-----------------------|----------|
+| Northgate LLC | 184000             | 2027-03-31   | vendor-agreement.txt L14 | none     |
+| Helix Data    | 96500              | 2026-11-30   | vendor-agreement.txt L27 | none     |
+| Arc Systems   | (not stated)       | 2027-01-15   | vendor-agreement.txt L33 | value    |
+
+Notes:
+- Arc Systems' value is absent from the agreement text; renewal date taken
+  from the schedule table. Not guessed.
+- Currency normalized to USD as printed; no conversion applied.
+- Low-confidence: Helix renewal date appears once, in a parenthetical;
+  flagged for confirmation against the amendment schedule.

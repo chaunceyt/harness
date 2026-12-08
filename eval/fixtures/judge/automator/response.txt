@@ -1,0 +1,7 @@
+Build result: SUCCESS.
+
+$ go build -o harness ./cmd/harness
+(exit 0, no diagnostics)
+
+Artifact: ./harness (12.4 MB), built from revision at workspace HEAD.
+No steps performed beyond the compile; nothing else touched.

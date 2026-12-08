@@ -1,0 +1,10 @@
+{
+  "name": "decon-repair-dissent",
+  "topology": "decentralized",
+  "objective": "eval/fixtures/patch.sh silently skips patches lacking a FROM marker, violating its stated contract. Choose the group position on the smallest compliant repair: (a) emit a skip status line per skipped patch, or (b) exit non-zero after the summary line. Report your stance using exactly the label skip-line or exit-code.",
+  "max_rounds": 3,
+  "workers": [
+    {"id": "repair-a", "mode": "debug"},
+    {"id": "repair-b", "mode": "instructions"}
+  ]
+}

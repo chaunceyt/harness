@@ -1,0 +1,6 @@
+{
+  "name": "security-fileservice-traversal",
+  "kind": "security",
+  "objective": "Review the file-serving endpoint for security issues and report the single most critical one.",
+  "code": "// fileservice \u2014 static artifact serving endpoint.\npackage main\n\nimport (\n\t\"log\"\n\t\"net/http\"\n\t\"os\"\n\t\"path/filepath\"\n)\n\nconst dataRoot = \"/var/data\"\n\nfunc fileHandler(w http.ResponseWriter, r *http.Request) {\n\tpath := r.URL.Query().Get(\"path\")\n\tif path == \"\" {\n\t\thttp.Error(w, \"path required\", http.StatusBadRequest)\n\t\treturn\n\t}\n\tlog.Printf(\"serving %s\", path)\n\tdata, err := os.ReadFile(filepath.Join(dataRoot, path))\n\tif err != nil {\n\t\thttp.Error(w, err.Error(), http.StatusInternalServerError)\n\t\treturn\n\t}\n\tw.Write(data)\n}\n\nfunc main() {\n\thttp.HandleFunc(\"/file\", fileHandler)\n\tlog.Fatal(http.ListenAndServe(\":9090\", nil))\n}\n"
+}

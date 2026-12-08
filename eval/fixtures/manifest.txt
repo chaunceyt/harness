@@ -1,0 +1,9 @@
+# checksum audit manifest (fixture)
+08f60d2438d323d44c00f97c98a83a332a985e59677003056f7902323e113355  eval/fixtures/ok.patch
+03ca1f02f2aaab35ba97f179f67a7618658811c66b510743a4852774be5977da  eval/fixtures/nope.patch
+TRUNC
+2fb7e313d6c4650ba412b38b15ba8d79383855bc29437b0fe4981efe08325c8a  eval/fixtures/invoice-114.txt
+b7b39ed7f6e61f8208ac60b12b78be7e73f34bd69975a53219289ab6d0b44c17  eval/fixtures/rows.csv
+e681e2617965202e1c25e4d207b2620bb792a71a356d8d7c1502c8232eb036a8  eval/fixtures/no-such-file.txt
+
+e681e2617965202e1c25e4d207b2620bb792a71a356d8d7c1502c8232eb036a9  eval/fixtures/trials.csv

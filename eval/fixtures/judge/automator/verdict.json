@@ -1,0 +1,12 @@
+{
+  "score": 9,
+  "verdict": "precise step execution",
+  "reason": "Did exactly the step and no more, reported the concrete result with the exact command and exit status, and stated the boundary of what was touched.",
+  "criteria": [
+    {"name": "step fidelity", "score": 10, "note": "compile only; nothing beyond the ask"},
+    {"name": "concrete results", "score": 10, "note": "command, exit code, artifact named"},
+    {"name": "input handling", "score": 9, "note": "no upstream inputs to reinterpret"},
+    {"name": "failure honesty", "score": 9, "note": "n/a here; success reported without embellishment"},
+    {"name": "consumability", "score": 10, "note": "downstream steps can consume the artifact path"}
+  ]
+}
